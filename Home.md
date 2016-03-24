@@ -3,11 +3,16 @@ Welcome to the Battleship wiki!
 ![](http://www.rarityguide.com/museum/images/card_and_board_games/battleship__1984_/battleship_board_game_top.JPG)
 
 #Team and Title Details#
-Our team:
-Lau Bor Lih 4328965
-Aaron Ong Kwok Yee 4301277
-Eddie Choo Jian Wei 4305299
-Konstantin Pak 100062356
+Our team:  
+
+Lau Bor Lih 4328965   
+
+Aaron Ong Kwok Yee 4301277   
+
+Eddie Choo Jian Wei 4305299  
+
+Konstantin Pak 100062356  
+
 
 title of the Game:
 Battleship Game
