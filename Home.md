@@ -24,6 +24,8 @@ ocean grid.
 Secretly place your fleet of 5 ships on your ocean grid. To place each ship, fit its 2 anchoring pegs into 2
 holes on your ocean grid. Your opponent does the same. Audio style will be like real battleship explosive. Visual style is the grid 10 X 10 board.
 
+The main OS that is used to by the battleship game is Microsoft Windows, iOS, Android.
+
 
 
 
