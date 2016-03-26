@@ -52,7 +52,7 @@ Try and sink all of the other player's before they sink all of your ships. All o
 1. Explosive audio to be played for when a player hit on target.
 2. Disappointing audio to be played for when a player miss the target.
 3. Winning and losing audio to be played at the end of the game.
-4. to be continue... 
+4. Grid board, hit miss, hit target, win,lose and ships images.
 
 
 
