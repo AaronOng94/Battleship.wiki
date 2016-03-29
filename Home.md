@@ -25,6 +25,9 @@ holes on your ocean grid. Your opponent does the same. Audio style will be like 
 
 The main OS that is used to by the battleship game is Microsoft Windows, iOS, Android.  
 
+# Flow and game screens
+## Flow
+
 # Gameplay
 ## Objective
 Try and sink all of the other player's before they sink all of your ships. All of the other player's ships are somewhere on his/her board. You try and hit them by selecting the coordinates of one of the squares on the board.
