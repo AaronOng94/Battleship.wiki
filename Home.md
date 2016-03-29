@@ -33,6 +33,15 @@ The main OS that is used to by the battleship game is Microsoft Windows, iOS, An
 Main Menu
 [[images/main_menu.PNG]]
 
+Instructions
+[[images/instructions.PNG]]
+
+Ship Positioning UI
+[[images/ship_positioning.PNG]]
+
+Match End UI
+[[images/match_end.PNG]]
+
 ## Game
 # Gameplay
 ## Objective
