@@ -42,6 +42,22 @@ Ship Positioning UI
 Match End UI  
 [[images/match_end.PNG]]
 
+# User Interface
+## Main Menu
+Starting menu to press start game.
+
+## Instructions
+A briefly description and instruction of the game is shown on this screen for players before going into the game.
+
+## Ship position UI
+In this UI, players are asked to position their ship my using the icon rotate or move to position and angle each ships at will and come up with their own positioning strategy.
+
+## In-game interaction
+The board is in grid and divided into many small boxes.During the game, players will take turn guessing the position of the opponent ships and try to hit all of them as fast as possible. When a player chooses a box to hit on, an image will be displayed in the chosen box to determine whether the player miss or hit and will alert a sound to matched with the condition. The first player that manage to hit all of his/her opponent's ships wins the game. 
+
+## Match End UI
+This UI will appear after the game ends and it will show the result and scores for that particular player who is playing on that screen.
+
 # Gameplay
 ## Objective
 Try and sink all of the other player's before they sink all of your ships. All of the other player's ships are somewhere on his/her board. You try and hit them by selecting the coordinates of one of the squares on the board.
