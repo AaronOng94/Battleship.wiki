@@ -1,6 +1,6 @@
 Welcome to the Battleship wiki!
 ![](wiki/images/battleship.jpg)
-![](http://www.rarityguide.com/museum/images/card_and_board_games/battleship__1984_/battleship_board_game_top.JPG)
+![](http://archive.beefjack.com/files/2012/02/Battleship-Game-Announced-header.jpg)
 
 #Team and Title Details#
 Our team:  
@@ -32,7 +32,7 @@ Try and sink all of the other player's before they sink all of your ships. All o
 ## Rules
 ### Before starting of a game
 1. Each person will have 5 ships to be placed on any coordinates on the screen.  
-2. Ships included a Carrier (5 spaces), Battleship (3 spaces), Cruiser (3 spaces), Submarine (3 spaces) and Destroyer (2 spaces).
+2. Ships included a Carrier (5 spaces), Battleship (4 spaces), Cruiser (3 spaces), Submarine (3 spaces) and Destroyer (2 spaces).
 2. Each ship can be placed horizontally or vertically.  
 3. Once game has started, the players are forbidden to move the ships.
 
