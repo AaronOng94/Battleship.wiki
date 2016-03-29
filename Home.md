@@ -1,8 +1,8 @@
-Welcome to the Battleship wiki!
+# **Welcome to the Battleship wiki!**
 ![](wiki/images/battleship.jpg)
 ![](http://archive.beefjack.com/files/2012/02/Battleship-Game-Announced-header.jpg)
 
-#Team and Title Details
+# Team and Title Details
 Our team:  
 
 Lau Bor Lih 4328965   
