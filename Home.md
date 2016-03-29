@@ -2,7 +2,7 @@ Welcome to the Battleship wiki!
 ![](wiki/images/battleship.jpg)
 ![](http://archive.beefjack.com/files/2012/02/Battleship-Game-Announced-header.jpg)
 
-#Team and Title Details#
+#Team and Title Details
 Our team:  
 
 Lau Bor Lih 4328965   
@@ -27,7 +27,11 @@ The main OS that is used to by the battleship game is Microsoft Windows, iOS, An
 
 # Flow and game screens
 ## Flow
+![](https://www.dropbox.com/s/6puwnavvqievpa7/7.PNG?dl=0)
 
+## Game screens
+
+## Game
 # Gameplay
 ## Objective
 Try and sink all of the other player's before they sink all of your ships. All of the other player's ships are somewhere on his/her board. You try and hit them by selecting the coordinates of one of the squares on the board.
