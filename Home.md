@@ -27,7 +27,7 @@ The main OS that is used to by the battleship game is Microsoft Windows, iOS, An
 
 # Flow and game screens
 ## Flow
-![](https://www.dropbox.com/s/6puwnavvqievpa7/7.PNG?dl=0)
+![](http://imgur.com/6W9dx3W)
 
 ## Game screens
 
