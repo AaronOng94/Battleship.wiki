@@ -28,7 +28,10 @@ The main OS that is used to by the battleship game is Microsoft Windows, iOS, An
 # Flow and game screens
 ## Flow
 [[images/game_flow.PNG]]
+
 ## Game screens
+Main Menu
+[[images/main_menu.PNG]]
 
 ## Game
 # Gameplay
@@ -60,4 +63,3 @@ Try and sink all of the other player's before they sink all of your ships. All o
 
 
  
-
