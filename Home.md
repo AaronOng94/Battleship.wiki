@@ -42,7 +42,6 @@ Ship Positioning UI
 Match End UI  
 [[images/match_end.PNG]]
 
-## Game
 # Gameplay
 ## Objective
 Try and sink all of the other player's before they sink all of your ships. All of the other player's ships are somewhere on his/her board. You try and hit them by selecting the coordinates of one of the squares on the board.
