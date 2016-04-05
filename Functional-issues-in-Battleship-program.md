@@ -1,7 +1,7 @@
 ##  1. Rotating Buttons
-###  Rotate Horizon Button
+###  i. Rotate Horizon Button
 This button is supposed to rotate your ship to a horizontal position but instead it moves your ship to the left by 1 or 2 tiles from its current position.
-### Rotate Vertical Button
+### ii. Rotate Vertical Button
 This button is supposed to rotate your ship to a vertical position but instead it moves your ship to the left by 1 or 2 tiles from its current position.
 
 ## 2. Click to Place Ship
