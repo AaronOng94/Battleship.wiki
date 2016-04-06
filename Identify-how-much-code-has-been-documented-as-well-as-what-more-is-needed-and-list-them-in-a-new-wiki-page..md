@@ -64,9 +64,11 @@ ReadOnly Property that counts the score.
     End Property
 `
 5.
+
 `<summary>
 Generate the random positions of the ships and checks whether the placement successful or not.
-</summary>`
+</summary>
+`
 ` Public Overridable Sub RandomizeDeployment()
         Dim placementSuccessful As Boolean
         Dim heading As Direction
@@ -106,7 +108,8 @@ Ship.vb
 1.
 `<summary>
 Property to return _col variable
-</summary>`
+</summary>
+`
 `    Public ReadOnly Property Column() As Integer
         Get
             Return _col
@@ -116,20 +119,21 @@ Property to return _col variable
 2. 
 `<summary>
 Property to return the _direction variable
-</summary>`
+</summary>
+`
 
 `Public ReadOnly Property Direction() As Direction
         Get
             Return _direction
         End Get
-    End Property`
+    End Property
+`
     
 3.
-`Public ReadOnly Property Direction() As Direction
-        Get
-            Return _direction
-        End Get
-    End Property` 
+
+`<summary>
+Access to the new ships.
+</summary>` 
 `    Public Sub New(ByVal ship As ShipName)
         _shipName = ship
         _tiles = New List(Of Tile)()
