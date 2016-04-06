@@ -19,34 +19,40 @@ To assign the names to newly created ships.
     End Sub
 
    2.
-
-' <summary>
+` <summary>
 Setting of ReadOnly Property that returns the length's value of a ship deducted 1
-' </summary>
-
+</summary>
+`
+`
  Public ReadOnly Property IsDestroyed() As Boolean
         Get
             'Check if all ships are destroyed... -1 for the none ship
             Return _playerGrid.ShipsKilled = [Enum].GetValues(GetType(ShipName)).Length - 1
         End Get
     End Property
+`
 
 3.
-' <summary>
- Setting of ReadOnly Property that returns the number if hits.
-' </summary>
+`
+<summary>
+Setting of ReadOnly Property that returns the number if hits.
+</summary>
+`
 
+`
     Public ReadOnly Property Hits() As Integer
         Get
             Return _hits
         End Get
     End Property
-
+`
 4.
-''' <summary>
-'''  ReadOnly Property 
-''' </summary>
-
+`
+<summary>
+ReadOnly Property that counts the score.
+</summary>
+`
+`
     Public ReadOnly Property Score() As Integer
         Get
             If IsDestroyed Then
@@ -56,13 +62,12 @@ Setting of ReadOnly Property that returns the length's value of a ship deducted 
             End If
         End Get
     End Property
-
+`
 5.
-''' <summary>
-''' Generate the random positions of the ships and checks whether the placement successful or not.
-''' </summary>
-
-    Public Overridable Sub RandomizeDeployment()
+`<summary>
+Generate the random positions of the ships and checks whether the placement successful or not.
+</summary>`
+` Public Overridable Sub RandomizeDeployment()
         Dim placementSuccessful As Boolean
         Dim heading As Direction
 
@@ -96,58 +101,58 @@ Setting of ReadOnly Property that returns the length's value of a ship deducted 
             Loop While Not placementSuccessful
         Next
     End Sub
-
+`
 Ship.vb 
 1.
-''' <summary>
-''' Property to return _col variable
-''' </summary>
-    Public ReadOnly Property Column() As Integer
+`<summary>
+Property to return _col variable
+</summary>`
+`    Public ReadOnly Property Column() As Integer
         Get
             Return _col
         End Get
-    End Property
-
+    End Property`
+  
 2. 
-''' <summary>
-''' Property to return the _direction variable
-''' </summary>
-    
-Public ReadOnly Property Direction() As Direction
+`<summary>
+Property to return the _direction variable
+</summary>`
+
+`Public ReadOnly Property Direction() As Direction
         Get
             Return _direction
         End Get
-    End Property
-
-3. 
-''' <summary>
-''' The new method to access the new ship;s size in enumerator.
-''' </summary>
-
-    Public Sub New(ByVal ship As ShipName)
+    End Property`
+    
+3.
+`Public ReadOnly Property Direction() As Direction
+        Get
+            Return _direction
+        End Get
+    End Property` 
+`    Public Sub New(ByVal ship As ShipName)
         _shipName = ship
         _tiles = New List(Of Tile)()
 
         'gets the ship size from the enumarator
         _sizeOfShip = _shipName
-    End Sub
-
+    End Sub`
 4.
-''' <summary>
-''' Increments the hits by 1
-''' </summary>
+`<summary>
+Increments the hits by 1
+</summary>`
 
-    Public Sub Hit()
+`    Public Sub Hit()
         _hitsTaken = _hitsTaken + 1
     End Sub
+`
 
 5.
-''' <summary>
-''' Property that returns the boolean value whether it is destroyed or not.
-''' </summry>
-
-    Public ReadOnly Property IsDestroyed() As Boolean
+`<summary>
+Property that returns the boolean value whether it is destroyed or not.
+</summry>`
+`    Public ReadOnly Property IsDestroyed() As Boolean
         Get
             Return Hits = Size
         End Get
-    End Property
+    End Property`
