@@ -1,5 +1,5 @@
 These are the codes that should have been documented:  
-Player.vb
+# Player.vb
 `<summary>
 To assign the names to newly created ships.
 </summary>
@@ -100,7 +100,7 @@ Generate the random positions of the ships and checks whether the placement succ
         Next
     End Sub
 
-Ship.vb 
+# Ship.vb 
 1.
 `<summary>
 Property to return _col variable
@@ -154,4 +154,4 @@ Property that returns the boolean value whether it is destroyed or not.
         Get
             Return Hits = Size
         End Get
-    End Property
+   End Property
