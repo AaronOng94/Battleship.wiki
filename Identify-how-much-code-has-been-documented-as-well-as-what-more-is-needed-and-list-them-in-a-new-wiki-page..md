@@ -1,5 +1,6 @@
 These are the codes that should have been documented:  
 # Player.vb
+1.
 `<summary>
 To assign the names to newly created ships.
 </summary>
