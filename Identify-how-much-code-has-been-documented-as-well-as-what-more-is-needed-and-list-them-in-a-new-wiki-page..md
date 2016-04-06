@@ -113,6 +113,7 @@ Property to return _col variable
       End Property
   
 2. 
+
 `<summary>
 Property to return the _direction variable
 </summary>`
