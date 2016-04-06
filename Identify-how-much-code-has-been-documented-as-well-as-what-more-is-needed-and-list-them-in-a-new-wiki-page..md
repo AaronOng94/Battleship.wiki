@@ -106,11 +106,11 @@ Generate the random positions of the ships and checks whether the placement succ
 Property to return _col variable
 </summary>`
 
-   Public ReadOnly Property Column() As Integer
-        Get
-            Return _col
-        End Get
-    End Property
+      Public ReadOnly Property Column() As Integer
+           Get
+               Return _col
+           End Get
+      End Property
   
 2. 
 `<summary>
