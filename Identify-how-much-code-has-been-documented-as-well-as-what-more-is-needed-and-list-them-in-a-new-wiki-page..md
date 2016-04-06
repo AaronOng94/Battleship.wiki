@@ -19,9 +19,10 @@ To assign the names to newly created ships.
     End Sub
 
    2.
- ''' <summary>
-''' Setting of ReadOnly Property that returns the length's value of a ship deducted 1
-''' </summary>
+
+' <summary>
+Setting of ReadOnly Property that returns the length's value of a ship deducted 1
+' </summary>
 
  Public ReadOnly Property IsDestroyed() As Boolean
         Get
@@ -31,9 +32,9 @@ To assign the names to newly created ships.
     End Property
 
 3.
-''' <summary>
-''' Setting of ReadOnly Property that returns the number if hits.
-''' </summary>
+' <summary>
+ Setting of ReadOnly Property that returns the number if hits.
+' </summary>
 
     Public ReadOnly Property Hits() As Integer
         Get
