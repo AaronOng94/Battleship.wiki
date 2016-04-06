@@ -117,11 +117,11 @@ Property to return _col variable
 Property to return the _direction variable
 </summary>`
 
-   Public ReadOnly Property Direction() As Direction
-        Get
-            Return _direction
-        End Get
-    End Property
+      Public ReadOnly Property Direction() As Direction
+           Get
+               Return _direction
+          End Get
+      End Property
     
 3.
 `<summary>
