@@ -5,7 +5,7 @@ To assign the names to newly created ships.
 </summary>
 <value>The <c>_game = controller</c></value>
 `
- Public Sub New(ByVal controller As BattleShipsGame)
+` Public Sub New(ByVal controller As BattleShipsGame)
         _game = controller
 
         'for each ship add the ships name so the seagrid knows about them
@@ -16,7 +16,8 @@ To assign the names to newly created ships.
         Next
 
         RandomizeDeployment()
-    End Sub
+    End Sub`
+
 
    2.
 ` <summary>
