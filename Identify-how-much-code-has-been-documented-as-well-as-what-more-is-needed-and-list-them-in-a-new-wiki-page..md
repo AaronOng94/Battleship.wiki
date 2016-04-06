@@ -150,8 +150,8 @@ Increments the hits by 1
 Property that returns the boolean value whether it is destroyed or not.
 </summary>`
 
-  Public ReadOnly Property IsDestroyed() As Boolean
-        Get
-            Return Hits = Size
-        End Get
-   End Property
+     Public ReadOnly Property IsDestroyed() As Boolean
+          Get
+              Return Hits = Size
+          End Get
+      End Property
