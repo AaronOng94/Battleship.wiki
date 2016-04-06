@@ -106,7 +106,7 @@ Ship.vb
 Property to return _col variable
 </summary>`
 
-    Public ReadOnly Property Column() As Integer
+   Public ReadOnly Property Column() As Integer
         Get
             Return _col
         End Get
@@ -150,7 +150,7 @@ Increments the hits by 1
 Property that returns the boolean value whether it is destroyed or not.
 </summary>`
 
-   Public ReadOnly Property IsDestroyed() As Boolean
+  Public ReadOnly Property IsDestroyed() As Boolean
         Get
             Return Hits = Size
         End Get
