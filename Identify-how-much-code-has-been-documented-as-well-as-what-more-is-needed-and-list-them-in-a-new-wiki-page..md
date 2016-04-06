@@ -5,6 +5,7 @@ To assign the names to newly created ships.
 </summary>
 <value>The <c>_game = controller</c></value>
 `
+
 Public Sub New(ByVal controller As BattleShipsGame)
         _game = controller
 
