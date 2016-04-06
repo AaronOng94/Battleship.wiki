@@ -1,13 +1,15 @@
 These are the codes that should have been documented:  
-# Player.vb
+*  Player.vb
+*  Ship.vb
+
 1.
 `<summary>
 To assign the names to newly created ships.
 </summary>
 <value>The <c>_game = controller</c></value>
 `
-
-    Public Sub New(ByVal controller As BattleShipsGame)
+  
+     Public Sub New(ByVal controller As BattleShipsGame)
         _game = controller
 
         'for each ship add the ships name so the seagrid knows about them
@@ -21,7 +23,7 @@ To assign the names to newly created ships.
     End Sub
 
 
-   2.
+2.
 `<summary>
 Setting of ReadOnly Property that returns the length's value of a ship deducted 1
 </summary>
@@ -101,8 +103,8 @@ Generate the random positions of the ships and checks whether the placement succ
         Next
     End Sub
 
-# Ship.vb 
-1.
+6.
+
 `<summary>
 Property to return _col variable
 </summary>`
@@ -113,7 +115,7 @@ Property to return _col variable
            End Get
       End Property
   
-2. 
+7. 
 
 `<summary>
 Property to return the _direction variable
@@ -125,7 +127,8 @@ Property to return the _direction variable
           End Get
       End Property
     
-3.
+8.
+
 `<summary>
 Access to the new ships.
 </summary>`
@@ -137,7 +140,8 @@ Access to the new ships.
         'gets the ship size from the enumarator
         _sizeOfShip = _shipName
     End Sub
-4.
+9.
+
 `<summary>
 Increments the hits by 1
 </summary>`
@@ -147,7 +151,8 @@ Increments the hits by 1
     End Sub
 
 
-5.
+10.
+
 `<summary>
 Property that returns the boolean value whether it is destroyed or not.
 </summary>`
