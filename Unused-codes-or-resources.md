@@ -1,5 +1,3 @@
-#Unused codes#
-
 #Unused resources#
 ##Images##
 Swinburne.jpg  
