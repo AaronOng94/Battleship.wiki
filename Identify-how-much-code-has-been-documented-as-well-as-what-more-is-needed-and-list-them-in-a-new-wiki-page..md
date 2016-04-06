@@ -4,8 +4,8 @@ Player.vb
 To assign the names to newly created ships.
 </summary>
 <value>The <c>_game = controller</c></value>
-`
-` Public Sub New(ByVal controller As BattleShipsGame)
+
+Public Sub New(ByVal controller As BattleShipsGame)
         _game = controller
 
         'for each ship add the ships name so the seagrid knows about them
@@ -16,44 +16,40 @@ To assign the names to newly created ships.
         Next
 
         RandomizeDeployment()
-    End Sub`
+    End Sub
 
 
    2.
-` <summary>
+ <summary>
 Setting of ReadOnly Property that returns the length's value of a ship deducted 1
 </summary>
-`
-`
+
  Public ReadOnly Property IsDestroyed() As Boolean
         Get
             'Check if all ships are destroyed... -1 for the none ship
             Return _playerGrid.ShipsKilled = [Enum].GetValues(GetType(ShipName)).Length - 1
         End Get
     End Property
-`
+
 
 3.
-`
 <summary>
 Setting of ReadOnly Property that returns the number if hits.
 </summary>
-`
 
-`
+
     Public ReadOnly Property Hits() As Integer
         Get
             Return _hits
         End Get
     End Property
-`
+
 4.
-`
+
 <summary>
 ReadOnly Property that counts the score.
 </summary>
-`
-`
+
     Public ReadOnly Property Score() As Integer
         Get
             If IsDestroyed Then
@@ -63,14 +59,14 @@ ReadOnly Property that counts the score.
             End If
         End Get
     End Property
-`
+
 5.
 
-`<summary>
+<summary>
 Generate the random positions of the ships and checks whether the placement successful or not.
 </summary>
-`
-` Public Overridable Sub RandomizeDeployment()
+
+ Public Overridable Sub RandomizeDeployment()
         Dim placementSuccessful As Boolean
         Dim heading As Direction
 
@@ -104,59 +100,58 @@ Generate the random positions of the ships and checks whether the placement succ
             Loop While Not placementSuccessful
         Next
     End Sub
-`
+
 Ship.vb 
 1.
-`<summary>
+<summary>
 Property to return _col variable
 </summary>
-`
-`    Public ReadOnly Property Column() As Integer
+
+    Public ReadOnly Property Column() As Integer
         Get
             Return _col
         End Get
-    End Property`
+    End Property
   
 2. 
-`<summary>
+<summary>
 Property to return the _direction variable
 </summary>
-`
 
-`Public ReadOnly Property Direction() As Direction
+
+Public ReadOnly Property Direction() As Direction
         Get
             Return _direction
         End Get
     End Property
-`
     
 3.
 
-`<summary>
+<summary>
 Access to the new ships.
-</summary>` 
-`    Public Sub New(ByVal ship As ShipName)
+</summary>
+    Public Sub New(ByVal ship As ShipName)
         _shipName = ship
         _tiles = New List(Of Tile)()
 
         'gets the ship size from the enumarator
         _sizeOfShip = _shipName
-    End Sub`
+    End Sub
 4.
-`<summary>
+<summary>
 Increments the hits by 1
-</summary>`
+</summary>
 
-`    Public Sub Hit()
+    Public Sub Hit()
         _hitsTaken = _hitsTaken + 1
     End Sub
-`
+
 
 5.
-`<summary>
+<summary>
 Property that returns the boolean value whether it is destroyed or not.
-</summry>`
-`    Public ReadOnly Property IsDestroyed() As Boolean
+</summry>
+   Public ReadOnly Property IsDestroyed() As Boolean
         Get
             Return Hits = Size
         End Get
